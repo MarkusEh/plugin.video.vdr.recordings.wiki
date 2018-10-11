@@ -20,9 +20,9 @@ This is the default. Except for folders, that only contain recordings with the s
 ### b) Create files required by the KODI scrapper
 Use the context menu of any folder to create the .strm files. .strm files of all your VDR recordings will be created, regardless of the folder you you are currently in. Locations of the created .strm files:
 
-* special://home/userdata/addon_data/plugin.video.vdr.recordings/Movies
-* special://home/userdata/addon_data/plugin.video.vdr.recordings/TV shows
-* special://home/userdata/addon_data/plugin.video.vdr.recordings/Music videos
+* special://userdata/addon_data/plugin.video.vdr.recordings/Movies
+* special://userdata/addon_data/plugin.video.vdr.recordings/TV shows
+* special://userdata/addon_data/plugin.video.vdr.recordings/Music videos
 
 ### c) Add these paths to your video library and scrap.
 The file names match the movie titles, not the folder names. So keep the default KODI setting during scrapping.
