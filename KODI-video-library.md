@@ -25,5 +25,7 @@ Use the context menu of any folder to create the .strm files. .strm files of all
 * special://home/userdata/addon_data/Music videos
 
 ### c) Add these paths to your video library and scrap.
+The file names match the movie titles, not the folder names. So keep the default KODI setting during scrapping.
+
 
 Note: The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
