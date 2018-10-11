@@ -24,4 +24,4 @@ Once this is done, use the context menu of any folder to create the .strm files 
 
 After these files are generated, you can add the paths to your video library and scrap.
 
-Note: The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, 
+Note: The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
