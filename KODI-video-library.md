@@ -1,6 +1,7 @@
 The plugin supports the KODI video library. For that, file structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files pointing to the actual video files will be created.
+To achieve that, you have to:
 
-### Here is the howto:
+### a) Categorize the VDR recordings
 
 **Music videos:**
 
@@ -16,12 +17,13 @@ The plugin will automatically add SxxExx to the title of each TV show. If this i
 
 This is the default. Except for folders, that only contain recordings with the same title. If this happens for a movie, for example because you recorded the same movie twice, you can change the content type of the folder with the context menu.
 
-Once this is done, use the context menu of any folder to create the .strm files in:
+### b) Create the files required by the KODI scrapper
+Use the context menu of any folder to create the .strm files. .strm files of all your VDR recordings will be created, regardless of the folder you you are currently in. Locations of the created .strm files:
 
 * special://home/userdata/addon_data/Movies
 * special://home/userdata/addon_data/TV shows
 * special://home/userdata/addon_data/Music videos
 
-After these files are generated, you can add the paths to your video library and scrap.
+### c) Add these paths to your video library and scrap.
 
 Note: The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
