@@ -18,7 +18,7 @@ The plugin will automatically add SxxExx to the title of each TV show. If this i
 This is the default. Except for folders, that only contain recordings with the same title. If this happens for a movie, for example because you recorded the same movie twice, you can change the content type of the folder with the context menu.
 
 ### b) Create files required by the KODI scrapper
-Use the context menu of any folder to create the .strm files. .strm files of all your VDR recordings will be created, regardless of the folder you you are currently in. Locations of the created .strm files:
+Use the context menu (menu entry "Add all recordings to Library") of any folder to create the .strm files. .strm files of all your VDR recordings will be created, regardless of the folder you you are currently in. Locations of the created .strm files:
 
 * special://userdata/addon_data/plugin.video.vdr.recordings/Movies
 * special://userdata/addon_data/plugin.video.vdr.recordings/TV shows
