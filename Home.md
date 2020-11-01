@@ -4,5 +4,5 @@ Use the context menu in any folder to search in the title of all VDR recordings.
 
 You can create KODI libraries, see https://github.com/MarkusEh/plugin.video.vdr.recordings/wiki/KODI-video-library 
 
-Important KODI setting:
+Recommended KODI setting:
 (System) -> Media -> Videos -> "Extract thumbnails from video files": This should be on, to see the thumbnails in this plugin.
