@@ -5,4 +5,5 @@ You can create KODI libraries, see https://github.com/MarkusEh/plugin.video.vdr.
 **Recommended vdr plugins:**
 
 https://github.com/MarkusEh/vdr-plugin-tvscraper
+
 https://github.com/kfb77/vdr-plugin-markad
