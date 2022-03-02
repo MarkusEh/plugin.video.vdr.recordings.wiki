@@ -2,5 +2,7 @@ The KODI plugin plugin.video.vdr.recordings allows to play VDR (http://www.tvdr.
 
 You can create KODI libraries, see https://github.com/MarkusEh/plugin.video.vdr.recordings/wiki/KODI-video-library 
 
-Recommended vdr plugin:
+**Recommended vdr plugins:**
+
 https://github.com/MarkusEh/vdr-plugin-tvscraper
+https://github.com/kfb77/vdr-plugin-markad
