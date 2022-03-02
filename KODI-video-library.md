@@ -5,11 +5,11 @@ To achieve that, you have to:
 
 **tvscraper support:**
 
-Use of https://github.com/MarkusEh/vdr-plugin-tvscraper is recommended
+Use of https://github.com/MarkusEh/vdr-plugin-tvscraper is recommended.
 This plugin will use information like text in subtitle, description, ... to find the correct movie / TV show.
 Automated detection (movie or TV show) is supported, as well as finding the season and episode numbers.
 Such information is passed to the KODI scraper.
-As a result, no manual categorization (as described below) is required for movies / TV shows, if you use vdr-plugin-tvscraper
+As a result, no manual categorization (as described below) is required for movies / TV shows, if you use vdr-plugin-tvscraper.
 
 **Music videos:**
 
