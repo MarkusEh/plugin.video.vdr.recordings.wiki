@@ -3,10 +3,17 @@ To achieve that, you have to:
 
 ### a) Categorize the VDR recordings
 
+** tvscraper support: **
+Use of https://github.com/MarkusEh/vdr-plugin-tvscraper is recommended
+This plugin will use information like text in subtitle, description, ... to find the correct movie / TV show.
+Automated detection (movie or TV show) is supported, as well as finding the season and episode numbers.
+Such information is passed to the KODI scraper.
+As a result, no manual categorization (as described below) is required for movies / TV shows, if you use vdr-plugin-tvscraper
+
 **Music videos:**
 
 If you have music videos, make sure to not mix them with other recordings in one folder.
-Mark all folders containing music videos using the context menu. No automated detection.
+Mark all folders containing music videos using the context menu. No automated detection. No detection by vdr-plugin-tvscraper. Manual activity is required.
 
 **TV shows:**
 
