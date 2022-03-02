@@ -3,7 +3,8 @@ To achieve that, you have to:
 
 ### a) Categorize the VDR recordings
 
-** tvscraper support: **
+**tvscraper support:**
+
 Use of https://github.com/MarkusEh/vdr-plugin-tvscraper is recommended
 This plugin will use information like text in subtitle, description, ... to find the correct movie / TV show.
 Automated detection (movie or TV show) is supported, as well as finding the season and episode numbers.
