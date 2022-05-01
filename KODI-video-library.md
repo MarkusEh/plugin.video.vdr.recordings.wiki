@@ -1,4 +1,4 @@
-The plugin supports the KODI video library. For that, file structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files pointing to the actual video files will be created.
+The plugin supports the KODI video library. For that, file structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files or symbolic links pointing to the actual video files will be created.
 To achieve that, you have to:
 
 ### a) Categorize the VDR recordings
@@ -18,6 +18,9 @@ Mark all folders containing music videos using the context menu. No automated de
 
 **TV shows:**
 
+If you have vdr-plugin-tvscraper, normally no manual activity is required.
+If you don't have vdr-plugin-tvscraper, or the vdr-plugin-tvscraper data are wrong:
+
 If you have TV shows, make sure to not mix them with other recordings in one folder.
 The plugin will automatically add SxxExx to the title of each TV show. If this is missing, mark the folder using the context menu. The SxxExx values are automatically created based on the recording time, starting with S01E01 for the first recording in the folder. If this is wrong, you can manually set the season and / or episode number for each recording. SxxExx of subsequent recordings will be updated automatically.
 
@@ -26,6 +29,7 @@ The plugin will automatically add SxxExx to the title of each TV show. If this i
 This is the default. Except for folders, that only contain recordings with the same title. If this happens for a movie, for example because you recorded the same movie twice, you can change the content type of the folder with the context menu.
 
 ### b) Create files required by the KODI scraper
+First, enable "show hidden files and directories" in settings -> media -> general.
 Use the context menu (menu entry "Add all recordings to Library") of any folder to create the .strm files. .strm files of all your VDR recordings will be created, regardless of the folder you you are currently in. KODI APIs to update the library will be called for changed folders. Locations of the created .strm files:
 
 * special://userdata/addon_data/plugin.video.vdr.recordings/Movies
