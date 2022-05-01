@@ -35,8 +35,15 @@ Use the context menu (menu entry "Add all recordings to Library") of any folder 
 * special://userdata/addon_data/plugin.video.vdr.recordings/TV shows
 * special://userdata/addon_data/plugin.video.vdr.recordings/Music videos
 
+See https://kodi.wiki/view/Special_protocol for default OS mappings. For linux, this is (default mapping):
+* ~user/.kodi/userdata/addon_data/plugin.video.vdr.recordings/Movies
+* ~user/.kodi/userdata/addon_data/plugin.video.vdr.recordings/TV shows
+* ~user/.kodi/userdata/addon_data/plugin.video.vdr.recordings/Music videos
+
+Here, user is the user ID of the user who started KODI. ~user is the home directory of this user.
+
 ### c) Add these paths to your video library and scrap.
-First, enable "show hidden files and directories" in settings -> media -> general. This is required so that these folders can be selected as media source. Otherwise, the ".kodi" folder is not displayed.
+If the paths contain ".kodi", enable "show hidden files and directories" in settings -> media -> general. This is required so that these folders can be selected as media source. Otherwise, the ".kodi" folder is not displayed.
 The file names match the movie titles, not the folder names. So keep the default KODI setting during scraping.
 
 
