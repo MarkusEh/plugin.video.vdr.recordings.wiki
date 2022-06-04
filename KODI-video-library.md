@@ -1,7 +1,11 @@
 The plugin supports the KODI video library. For that, file structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files or symbolic links pointing to the actual video files will be created.
 To achieve that, you have to:
 
-### a) Categorize the VDR recordings
+### a) Kodi settings:
+- Enable "Show hidden files and directories" in Settings -> Media -> General
+- Enable "Combine split video items" in Settings -> Media -> Videos
+
+### b) Categorize the VDR recordings
 
 **tvscraper support:**
 
@@ -48,4 +52,5 @@ The file names match the movie titles, not the folder names. So keep the default
 For each scraper, go to the scraper settings and select your language (the default is en, not your UI language).
 
 
-Note: The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
+### Further notes:
+The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
