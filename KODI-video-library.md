@@ -45,6 +45,7 @@ Here, user is the user ID of the user who started KODI. ~user is the home direct
 ### c) Add these paths to your video library and scrap.
 If the paths contain ".kodi", enable "show hidden files and directories" in settings -> media -> general. This is required so that these folders can be selected as media source. Otherwise, the ".kodi" folder is not displayed.
 The file names match the movie titles, not the folder names. So keep the default KODI setting during scraping.
+For each scraper, go to the scraper settings and select your language (the default is en, not your UI language).
 
 
 Note: The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
