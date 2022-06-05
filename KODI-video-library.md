@@ -26,7 +26,7 @@ Here, user is the user ID of the user who started KODI. ~user is the home direct
 ### Add these paths to your video library and scrape
 The file names match the movie titles, not the folder names. So keep the default KODI setting during scraping.  
 For each scraper, go to the scraper settings and select your language (the default is en, not your UI language).  
-For best results, us the TVDB scraper for TV shows.
+For best results, use the TVDB scraper for TV shows.
 
 That's all. In case of new/changed/deleted VDR recordings, use the context menu (menu entry "Add all recordings to Library") again to update the .strm files and the KODI libraries.
 
