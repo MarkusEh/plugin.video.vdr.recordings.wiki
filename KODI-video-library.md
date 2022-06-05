@@ -24,9 +24,11 @@ See https://kodi.wiki/view/Special_protocol for default OS mappings. For linux, 
 Here, user is the user ID of the user who started KODI. ~user is the home directory of this user.
 
 ### Add these paths to your video library and scrape
-The file names match the movie titles, not the folder names. So keep the default KODI setting during scraping.
-For each scraper, go to the scraper settings and select your language (the default is en, not your UI language).
+The file names match the movie titles, not the folder names. So keep the default KODI setting during scraping.  
+For each scraper, go to the scraper settings and select your language (the default is en, not your UI language).  
 For best results, us the TVDB scraper for TV shows.
+
+That's all. In case of new/changed/deleted VDR recordings, use the context menu (menu entry "Add all recordings to Library") again to update the .strm files and the KODI libraries.
 
 ## Advanced options:
 ### Categorize the VDR recordings (advanced)
@@ -57,6 +59,6 @@ The plugin will automatically add SxxExx to the title of each TV show. If this i
 This is the default. Except for folders, that only contain recordings with the same title. If this happens for a movie, for example because you recorded the same movie twice, you can change the content type of the folder with the context menu.
 
 ### Further notes
-The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure.  
+The manual set information (folder content type, season and episode number) is saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure.  
 
 File structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files or symbolic links pointing to the actual video files will be created.
