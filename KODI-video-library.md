@@ -23,11 +23,6 @@ See https://kodi.wiki/view/Special_protocol for default OS mappings. For linux, 
 
 Here, user is the user ID of the user who started KODI. ~user is the home directory of this user.
 
-
-
-The plugin supports the KODI video library. For that, file structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files or symbolic links pointing to the actual video files will be created.
-To achieve that, you have to:
-
 ### Add these paths to your video library and scrap.
 If the paths contain ".kodi", enable "show hidden files and directories" in settings -> media -> general. This is required so that these folders can be selected as media source. Otherwise, the ".kodi" folder is not displayed.
 The file names match the movie titles, not the folder names. So keep the default KODI setting during scraping.
@@ -66,3 +61,5 @@ This is the default. Except for folders, that only contain recordings with the s
 
 ### Further notes:
 The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
+
+File structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files or symbolic links pointing to the actual video files will be created.
