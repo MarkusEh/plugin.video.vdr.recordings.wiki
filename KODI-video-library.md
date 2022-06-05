@@ -1,16 +1,16 @@
 ## Steps to add the VDR recordings to the KODI library
 
-### Kodi settings:
+### Kodi settings
 - Enable "Show hidden files and directories" in Settings -> Media -> General
 - Enable "Combine split video items" in Settings -> Media -> Videos
 
 ### Categorize the VDR recordings
 Install the vdr plugin https://github.com/MarkusEh/vdr-plugin-tvscraper and scrape the recordings with this plugin.
-If this is not possible, or you need more options: Read 'Categorize the VDR recordings (advanced)' (see below)
-
+If this is not possible, or you need more options: Read 'Categorize the VDR recordings (advanced)' (see below).  
+Note: KODI scrapers require all movies in one folder, and all TV shows in another folder. The plugin will take care of this, based on information from vdr-plugin-tvscraper.
 
 ### Create files required by the KODI scraper
-Use the context menu (menu entry "Add all recordings to Library") of any folder to create the .strm files. .strm files of all your VDR recordings will be created, regardless of the folder you you are currently in. KODI APIs to update the library will be called for changed folders. Locations of the created .strm files:
+In this KODI plugin, use the context menu (menu entry "Add all recordings to Library") of any folder to create the .strm files. .strm files of all your VDR recordings will be created, regardless of the folder you you are currently in. Locations of the created .strm files:
 
 * special://userdata/addon_data/plugin.video.vdr.recordings/Movies
 * special://userdata/addon_data/plugin.video.vdr.recordings/TV shows
@@ -23,15 +23,12 @@ See https://kodi.wiki/view/Special_protocol for default OS mappings. For linux, 
 
 Here, user is the user ID of the user who started KODI. ~user is the home directory of this user.
 
-### Add these paths to your video library and scrap.
-If the paths contain ".kodi", enable "show hidden files and directories" in settings -> media -> general. This is required so that these folders can be selected as media source. Otherwise, the ".kodi" folder is not displayed.
+### Add these paths to your video library and scrape
 The file names match the movie titles, not the folder names. So keep the default KODI setting during scraping.
 For each scraper, go to the scraper settings and select your language (the default is en, not your UI language).
-
+For best results, us the TVDB scraper for TV shows.
 
 ## Advanced options:
-
-
 ### Categorize the VDR recordings (advanced)
 
 **tvscraper support:**
@@ -59,7 +56,7 @@ The plugin will automatically add SxxExx to the title of each TV show. If this i
 
 This is the default. Except for folders, that only contain recordings with the same title. If this happens for a movie, for example because you recorded the same movie twice, you can change the content type of the folder with the context menu.
 
-### Further notes:
-The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure
+### Further notes
+The manual set information (folder content type, season and episode number) are saved in the VDR directory structure in files named "kodi". For that, you need write authorization in the VDR directory structure. There will be no other changes in the VDR directory structure.  
 
 File structures as required by KODI (https://kodi.wiki/view/Naming_video_files) are created. Note: The VDR files will neither be copied nor be moved, just .strm files or symbolic links pointing to the actual video files will be created.
