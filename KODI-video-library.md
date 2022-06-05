@@ -6,7 +6,7 @@
 
 ### Categorize the VDR recordings
 Install the vdr plugin https://github.com/MarkusEh/vdr-plugin-tvscraper and scrape the recordings with this plugin.
-If this is not possible, or you need more options: Scroll down to 'Categorize the VDR recordings (advanced)'
+If this is not possible, or you need more options: Read 'Categorize the VDR recordings (advanced)' (see below)
 
 
 ### Create files required by the KODI scraper
